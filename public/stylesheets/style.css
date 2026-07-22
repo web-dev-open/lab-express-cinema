@@ -1,8 +1,118 @@
 body {
-  padding: 50px;
-  font: 14px "Lucida Grande", Helvetica, Arial, sans-serif;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
 }
 
-a {
-  color: #00B7FF;
+/* Home Page Background */
+.home-container {
+  background: url('/images/cinema.jpg') no-repeat center center/cover;
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.home-content {
+  margin-right: 15%;
+  text-align: left;
+}
+
+.home-content h1 {
+  color: white;
+  font-size: 5rem;
+  font-weight: bold;
+  line-height: 1.1;
+  margin-bottom: 30px;
+}
+
+.btn-check-movies {
+  background-color: white;
+  color: #111;
+  padding: 15px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1rem;
+  display: inline-block;
+}
+
+/* Movies List Layout */
+.movies-page {
+  padding: 40px;
+}
+
+.movies-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px 60px;
+  margin-top: 30px;
+}
+
+.movie-card {
+  width: 200px;
+  text-align: center;
+}
+
+.movie-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 4px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.movie-card h3 {
+  font-size: 1rem;
+  margin: 12px 0 6px 0;
+}
+
+.movie-card a {
+  color: #3498db;
+  text-decoration: underline;
+  font-size: 0.9rem;
+}
+
+/* Movie Detail View */
+.detail-container {
+  padding: 40px;
+}
+
+.detail-layout {
+  display: flex;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.detail-layout img {
+  width: 220px;
+  height: auto;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.detail-info h2 {
+  font-size: 1.8rem;
+  margin: 0 0 10px 0;
+}
+
+.detail-info h3 {
+  font-size: 1.2rem;
+  margin: 0 0 15px 0;
+}
+
+.detail-info ul {
+  padding-left: 20px;
+  margin-bottom: 20px;
+}
+
+.detail-info p {
+  max-width: 600px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.go-back-link {
+  color: #3498db;
+  text-decoration: underline;
 }
